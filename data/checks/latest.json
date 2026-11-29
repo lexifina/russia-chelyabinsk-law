@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T06:22:26Z",
+ "generated": "2026-11-29T06:15:51Z",
  "latest": {
   "pravo-chelyabinsk|russia/chelyabinsk/acts": {
    "attempt": 1,
@@ -13,32 +13,25 @@
    },
    "census": {
     "checked": 2341,
-    "current": 2339,
+    "current": 2341,
     "gone": 0,
-    "held": 2339,
-    "newest_in_repo": "2026-11-18",
-    "pending": 2,
-    "repo": 2339,
+    "held": 2341,
+    "newest_in_repo": "2026-11-27",
+    "pending": 0,
+    "repo": 2341,
     "source_in_scope": 2341
    },
-   "check_id": "ru-pravo-chelyabinsk-20261128T052612Z",
-   "commits": {
-    "count": 2,
-    "from": "abf06795c97d46a1d6d10c4e405ebd461be4bb06",
-    "to": "6e4c7d91af1db3793262112da95bf038e484ed6e"
-   },
+   "check_id": "ru-pravo-chelyabinsk-20261129T051915Z",
+   "commits": null,
    "corpus": "russia/chelyabinsk/acts",
    "error": null,
-   "finished": "2026-11-28T05:27:24Z",
+   "finished": "2026-11-29T05:20:12Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region74: 2341 law-type documents listed (every page read); 2339 held here; 2 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "changed",
+   "note": "publication.pravo.gov.ru, block region74: 2341 law-type documents listed (every page read); 2341 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "7400202611270003",
-     "7400202611270006"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
@@ -46,29 +39,16 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "7400202611270003",
-     "7400202611270006"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "2341 law-type documents in block region74; newest published 2026-11-27",
    "source": "pravo-chelyabinsk",
-   "started": "2026-11-28T05:26:12Z",
+   "started": "2026-11-29T05:19:15Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "zakony-2026"
-     ],
-     "new_acts": []
-    },
-    "parts": [
-     "95-watch-20261128-001.json"
-    ]
+    "parts": []
    },
    "verify": {
     "cycle_days": 1,
