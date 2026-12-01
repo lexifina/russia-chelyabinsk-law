@@ -4,18 +4,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Chelyabinsk Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-11-30 05:19 UTC, Chelyabinsk Oblast: Official Internet Portal of Legal Information (region74): 15 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-01 05:22 UTC, Chelyabinsk Oblast: Official Internet Portal of Legal Information (region74): 15 addresses read; 5 added, 0 changed, 0 removed; changes found; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Chelyabinsk Oblast: Official Internet Portal of Legal Information (region74)](http://publication.pravo.gov.ru/documents/block/region74) | `zakony-<year>/` | daily | 2026-11-30 05:19 UTC | no change | watched |
+| [Chelyabinsk Oblast: Official Internet Portal of Legal Information (region74)](http://publication.pravo.gov.ru/documents/block/region74) | `zakony-<year>/` | daily | 2026-12-01 05:22 UTC | changes found | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-01 05:21](checks/2026-12.md#ru-pravo-chelyabinsk-20261201t052142z) | pravo-chelyabinsk | 15 | 5 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-chelyabinsk-law/compare/46a5a09beb22...0091cb493c46) |
 | [2026-11-30 05:18](checks/2026-11.md#ru-pravo-chelyabinsk-20261130t051816z) | pravo-chelyabinsk | 15 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-29 05:19](checks/2026-11.md#ru-pravo-chelyabinsk-20261129t051915z) | pravo-chelyabinsk | 15 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-28 05:26](checks/2026-11.md#ru-pravo-chelyabinsk-20261128t052612z) | pravo-chelyabinsk | 15 | 2 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-chelyabinsk-law/compare/abf06795c97d...6e4c7d91af1d) |
