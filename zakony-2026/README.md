@@ -1,6 +1,6 @@
 # Chelyabinsk Oblast: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 30 versions, from 2026-01-29 (latest in force: 2026-11-30) · <http://publication.pravo.gov.ru/documents/block/region74>
+Законы 2026 · 31 versions, from 2026-01-29 (latest in force: 2026-12-02) · <http://publication.pravo.gov.ru/documents/block/region74>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -65,6 +65,11 @@
 | Закон № 151-ЗО | [151-zo.md](151-zo.md) | 1 | 2026-11-30 |
 | Закон № 152-ЗО | [152-zo.md](152-zo.md) | 1 | 2026-11-30 |
 | Закон № 153-ЗО | [153-zo.md](153-zo.md) | 1 | 2026-11-30 |
+| Закон № 154-ЗО | [154-zo.md](154-zo.md) | 1 | 2026-12-02 |
+| Закон № 155-ЗО | [155-zo.md](155-zo.md) | 1 | 2026-12-02 |
+| Закон № 156-ЗО | [156-zo.md](156-zo.md) | 1 | 2026-12-02 |
+| Закон № 157-ЗО | [157-zo.md](157-zo.md) | 1 | 2026-12-02 |
+| Закон № 158-ЗО | [158-zo.md](158-zo.md) | 1 | 2026-12-02 |
 | Закон № 16-ЗО | [16-zo.md](16-zo.md) | 1 | 2026-03-03 |
 | Закон № 17-ЗО | [17-zo.md](17-zo.md) | 1 | 2026-03-03 |
 | Закон № 18-ЗО | [18-zo.md](18-zo.md) | 1 | 2026-03-05 |
