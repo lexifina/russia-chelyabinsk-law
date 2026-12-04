@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T06:13:11Z",
+ "generated": "2026-12-04T06:13:32Z",
  "latest": {
   "pravo-chelyabinsk|russia/chelyabinsk/acts": {
    "attempt": 1,
@@ -13,35 +13,25 @@
    },
    "census": {
     "checked": 2351,
-    "current": 2346,
+    "current": 2351,
     "gone": 0,
-    "held": 2346,
-    "newest_in_repo": "2026-11-30",
-    "pending": 5,
-    "repo": 2346,
+    "held": 2351,
+    "newest_in_repo": "2026-12-02",
+    "pending": 0,
+    "repo": 2351,
     "source_in_scope": 2351
    },
-   "check_id": "ru-pravo-chelyabinsk-20261203T052010Z",
-   "commits": {
-    "count": 2,
-    "from": "ade1cc9267dfdd85dabd936eaa5d6d2d2196ead5",
-    "to": "1a320aa10c022754716ad2877ff257fdbdfba0bf"
-   },
+   "check_id": "ru-pravo-chelyabinsk-20261204T051932Z",
+   "commits": null,
    "corpus": "russia/chelyabinsk/acts",
    "error": null,
-   "finished": "2026-12-03T05:21:19Z",
+   "finished": "2026-12-04T05:20:23Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region74: 2351 law-type documents listed (every page read); 2346 held here; 5 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "changed",
+   "note": "publication.pravo.gov.ru, block region74: 2351 law-type documents listed (every page read); 2351 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "7400202612020004",
-     "7400202612020005",
-     "7400202612020006",
-     "7400202612020007",
-     "7400202612020008"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
@@ -49,32 +39,16 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "7400202612020004",
-     "7400202612020005",
-     "7400202612020006",
-     "7400202612020007",
-     "7400202612020008"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "2351 law-type documents in block region74; newest published 2026-12-02",
    "source": "pravo-chelyabinsk",
-   "started": "2026-12-03T05:20:10Z",
+   "started": "2026-12-04T05:19:32Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "zakony-2026"
-     ],
-     "new_acts": []
-    },
-    "parts": [
-     "95-watch-20261203-001.json"
-    ]
+    "parts": []
    },
    "verify": {
     "cycle_days": 1,
