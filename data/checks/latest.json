@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:19:50Z",
+ "generated": "2026-12-07T06:16:21Z",
  "latest": {
   "pravo-chelyabinsk|russia/chelyabinsk/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 2352,
     "source_in_scope": 2352
    },
-   "check_id": "ru-pravo-chelyabinsk-20261206T052907Z",
+   "check_id": "ru-pravo-chelyabinsk-20261207T052739Z",
    "commits": null,
    "corpus": "russia/chelyabinsk/acts",
    "error": null,
-   "finished": "2026-12-06T05:30:02Z",
+   "finished": "2026-12-07T05:28:30Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region74: 2352 law-type documents listed (every page read); 2352 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "2352 law-type documents in block region74; newest published 2026-12-04",
    "source": "pravo-chelyabinsk",
-   "started": "2026-12-06T05:29:07Z",
+   "started": "2026-12-07T05:27:39Z",
    "unexplained": 0,
    "update": {
     "parts": []

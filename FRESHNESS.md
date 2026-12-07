@@ -6,7 +6,7 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Chelyabinsk Oblast: Official Internet Portal of Legal Information (region74) · `russia/chelyabinsk/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-06 05:30 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-07 05:28 UTC**.
 - Acts held here: 2 352; current at the source: 2 352; changed at the source since the version held here: 0; no longer at the source: 0.
 - Not published: 0 (—); with no reason: 0.
 
