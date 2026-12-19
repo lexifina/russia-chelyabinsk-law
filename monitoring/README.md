@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Chelyabinsk Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-18 12:04 UTC, Chelyabinsk Oblast: Official Internet Portal of Legal Information (region74): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-19 15:04 UTC, Chelyabinsk Oblast: Official Internet Portal of Legal Information (region74): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,13 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-19 15:04](checks/2026-12.md#ru-pravo-chelyabinsk-20261219t150430z) | pravo-chelyabinsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-19 13:44](checks/2026-12.md#ru-pravo-chelyabinsk-20261219t134454z) | pravo-chelyabinsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-19 11:04](checks/2026-12.md#ru-pravo-chelyabinsk-20261219t110422z) | pravo-chelyabinsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-19 10:04](checks/2026-12.md#ru-pravo-chelyabinsk-20261219t100420z) | pravo-chelyabinsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-19 09:04](checks/2026-12.md#ru-pravo-chelyabinsk-20261219t090424z) | pravo-chelyabinsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-19 08:04](checks/2026-12.md#ru-pravo-chelyabinsk-20261219t080423z) | pravo-chelyabinsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-19 05:11](checks/2026-12.md#ru-pravo-chelyabinsk-20261219t051152z) | pravo-chelyabinsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-18 12:04](checks/2026-12.md#ru-pravo-chelyabinsk-20261218t120427z) | pravo-chelyabinsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-18 11:04](checks/2026-12.md#ru-pravo-chelyabinsk-20261218t110436z) | pravo-chelyabinsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-18 09:04](checks/2026-12.md#ru-pravo-chelyabinsk-20261218t090424z) | pravo-chelyabinsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
