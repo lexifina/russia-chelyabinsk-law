@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-21T15:07:25Z",
+ "generated": "2026-12-22T15:07:43Z",
  "latest": {
   "pravo-chelyabinsk|russia/chelyabinsk/acts": {
    "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-chelyabinsk-20261221T150423Z",
+   "check_id": "ru-pravo-chelyabinsk-20261222T150427Z",
    "commits": null,
    "corpus": "russia/chelyabinsk/acts",
    "error": "RuntimeError: russia-chelyabinsk-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-21T15:04:25Z",
+   "finished": "2026-12-22T15:04:29Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-chelyabinsk",
-   "started": "2026-12-21T15:04:23Z",
+   "started": "2026-12-22T15:04:27Z",
    "unexplained": 0,
    "verify": null
   }
